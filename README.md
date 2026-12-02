@@ -1,6 +1,6 @@
 <div align="center">
 
-# 📈 NSE Stock Closing-Price Forecasting
+# 📈 STOCK MARKET PREDICTION 
 
 ### Deep-learning models for predicting the closing prices of five Indian market companies
 
